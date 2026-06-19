@@ -283,6 +283,7 @@ def main():
 
     args.device = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
     model = model.to(args.device)
+    print(model.parameters())
 
     # Training phase.
     trainset = read_dataset(args, args.train_path)
